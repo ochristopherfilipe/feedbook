@@ -297,10 +297,7 @@ a {
   place-items: center;
   width: 44px;
   height: 44px;
-  background: rgba(16, 22, 21, 0.86);
-  border-radius: 8px;
-  backdrop-filter: blur(16px);
-  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.34);
+  background: transparent;
 }
 
 .rail-action small {
