@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Resumo de Livro</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-fixed-dim": "#61a5ff",
+                        "outline-variant": "#454948",
+                        "surface-container-lowest": "#000000",
+                        "secondary-dim": "#a2e2c8",
+                        "tertiary-container": "#569df9",
+                        "on-primary-fixed": "#003c44",
+                        "surface-container": "#161a1a",
+                        "inverse-on-surface": "#525655",
+                        "tertiary-fixed": "#7eb2ff",
+                        "on-surface": "#fafdfc",
+                        "error": "#ff716c",
+                        "on-background": "#fafdfc",
+                        "on-secondary-container": "#9eddc4",
+                        "on-secondary-fixed-variant": "#286652",
+                        "surface-dim": "#0b0f0f",
+                        "surface-container-highest": "#212727",
+                        "on-surface-variant": "#a8acab",
+                        "inverse-surface": "#f7faf9",
+                        "surface": "#0b0f0f",
+                        "primary-fixed-dim": "#45d8ed",
+                        "secondary-fixed-dim": "#a2e2c8",
+                        "primary": "#58e7fb",
+                        "on-primary": "#00515b",
+                        "surface-container-low": "#101414",
+                        "on-secondary": "#1c5c48",
+                        "on-primary-container": "#00363d",
+                        "on-tertiary-container": "#001d3e",
+                        "outline": "#727676",
+                        "on-tertiary-fixed-variant": "#003a6f",
+                        "surface-variant": "#212727",
+                        "on-error-container": "#ffa8a3",
+                        "surface-bright": "#272d2d",
+                        "on-tertiary": "#002a54",
+                        "background": "#0b0f0f",
+                        "surface-tint": "#58e7fb",
+                        "on-error": "#490006",
+                        "error-dim": "#d7383b",
+                        "secondary": "#b0f0d6",
+                        "secondary-container": "#0b513d",
+                        "primary-dim": "#45d8ed",
+                        "on-tertiary-fixed": "#001834",
+                        "primary-container": "#1cc2d6",
+                        "primary-fixed": "#58e7fb",
+                        "error-container": "#9f0519",
+                        "tertiary": "#6daaff",
+                        "tertiary-dim": "#599ffb",
+                        "surface-container-high": "#1b2120",
+                        "on-primary-fixed-variant": "#005b66",
+                        "secondary-fixed": "#b0f0d6",
+                        "inverse-primary": "#006975",
+                        "on-secondary-fixed": "#004936"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background min-h-screen pb-safe">
+<!-- Top Navigation Bar (Shared Component) -->
+<header class="fixed top-0 w-full z-50 bg-[#0b0f0f]/60 backdrop-blur-xl shadow-[0px_0px_40px_rgba(0,0,0,0.4)] bg-[#101414] flex justify-between items-center px-6 h-16 max-w-screen-xl mx-auto">
+<button class="text-[#58e7fb] hover:bg-[#212727] transition-colors active:scale-95 duration-200 p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<h1 class="font-['Inter'] tracking-tight font-bold text-lg text-[#58e7fb]">Resumos</h1>
+<div class="w-8 h-8 rounded-full overflow-hidden border border-surface-variant cursor-pointer hover:bg-[#212727] transition-colors active:scale-95 duration-200">
+<img alt="Profile photo of user" class="w-full h-full object-cover" data-alt="Portrait of a young woman with a neutral expression, soft lighting, dark background, professional headshot style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCOcDjHX5Y-A8j1fVKsj5O7sSFmmj2mfZOJmrNkGBtmsrY_j9rRRfL-KP0QYtxFDCALFl5wZJa6smpLG3V8G52374fORsn887FEn2M40bheQlmTGaaUkRFa6XUytAudllVppOb4ba3QvmUFCnIPUtaH2PJ9PCKE6nkfZmbEp8SghYF8JIOsYSlEROlWU5OauNmouC6EwLFBY9qERlT1J5e0PrxHGlvk0s3MXf_Jtw0bjsu4O697Kl9obDRZhM6kHYSD_Ova9kYkExYV"/>
+</div>
+</header>
+<!-- Main Content Area -->
+<main class="pt-20 px-4 pb-24 h-full relative">
+<!-- Header: Book Info -->
+<div class="flex items-center gap-4 mb-6">
+<div class="w-12 h-16 rounded-DEFAULT overflow-hidden shadow-[0_0_15px_rgba(88,231,251,0.2)]">
+<img alt="Book Cover" class="w-full h-full object-cover" data-alt="Minimalist book cover design for 'The Psychology of Money', dark background with subtle gold typography, abstract geometric shapes" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXu9-dvA0L-DRszh-JTMAH-rc1onqfgSTydkgCf1v4hVOVd8wnmnzycRpGAuZbIOFrJ3jLBEIlCUxKd9VrwG56JY9lJJj0RkQt1-IwYB3SdzYBg9sIzFKk7VIjoCMH6gr4ZnZqVNpEHiU9HaH_WiiOgzlz7dbY7ofAzRMCXNa0yU-TB4UzOr4nPfSHTq8i1LsVcWsWVO-xfkzh9ViQZltb6yMDEencyNJpC_AopW9NFgqHxaqRNwuPof-6J6y9z-m0KGExl3Tj8-jS"/>
+</div>
+<div class="flex flex-col">
+<h2 class="text-on-background font-headline font-bold text-lg tracking-tight leading-tight">A Psicologia do<br/>Financeiro</h2>
+<p class="text-on-surface-variant font-body text-sm mt-1">Morgan Housel</p>
+</div>
+</div>
+<!-- Center Piece: Image Carousel -->
+<div class="relative w-full h-[397px] mb-4 overflow-hidden rounded-xl bg-surface-container-lowest">
+<!-- Slide 1 -->
+<div class="absolute inset-0 w-full h-full bg-surface-container-high rounded-xl overflow-hidden shadow-2xl z-10 flex flex-col justify-end p-6 bg-cover bg-center" data-alt="Abstract conceptual illustration of compound interest, growing gold coins transforming into a large glowing tree, dark green and teal color palette" style="background-image: linear-gradient(to top, rgba(11, 15, 15, 0.9), rgba(11, 15, 15, 0.2)), url('https://lh3.googleusercontent.com/aida-public/AB6AXuBxbdUHm6MROYmSeNLC48e_EkxqGVcXMjWj_bVaS-nuL7d_qhJgWPKpWhJCRU-M32qnoiPUFJUS8-a6EpcrZzXw01q_wU1OXI_HbbsDGdzSXEXj3EQL58pW-kChjt0ZZOo5-31zAeqf5UgbBgMddhyi9quQp3rWYJP343F6boPbjLIMsm99d4iDbCJ-p9UoyOzVQXo9dwR9c7ydFm4pYjhK0ATjaCE_wNSKP3h_Tum8ZZgqvjl8bD2XJA0VqzWG6dkkKM6tlAbpoBCr')">
+<div class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-xs font-bold self-start mb-2 backdrop-blur-md bg-opacity-80">
+                    O Poder dos Juros Compostos
+                </div>
+<h3 class="text-on-background font-headline font-bold text-xl leading-tight drop-shadow-md">
+                    O tempo é a maior força nos investimentos. Comece cedo, mesmo que com pouco.
+                </h3>
+</div>
+<!-- Partial Preview Slide 2 -->
+<div class="absolute top-4 bottom-4 right-[-85%] w-[85%] bg-surface-container-low rounded-xl overflow-hidden z-0 border border-outline-variant/10 opacity-70">
+<img alt="Preview slide" class="w-full h-full object-cover" data-alt="Conceptual image representing risk management, a person carefully walking on a glowing tightrope above a dark abyss, teal accents" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTVc4JxjDEddEcS8HUIQNLYcUP-RzYga6PMQvbYCo5G3pZMfhBHIsKbccRGuTd-oxAbgCbT05Ntc-ScK7vdLHqOo2e99e8Vjhr5wCsz9za9l9PA-XueDGW0xJKgB5M0hiw8iu2vyQRCpG9dHbGNF3B58xLEcKhubPxXxfq-6UTI8ymEJbhsnO26TGW6xetvry1JQT2_UcD81wakh5rsrjlOHFNCKPmfWgSRZJmBxNhBvmagm-OJ3gx0iFQLoLLbZ7yU0LaIa7VeScm"/>
+</div>
+<button class="absolute right-4 top-1/2 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-surface-container-low/60 backdrop-blur-md flex items-center justify-center border border-surface-variant/50 shadow-lg text-on-surface hover:bg-surface-variant transition-colors active:scale-95">
+<span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+</button></div>
+<!-- Audio Player -->
+<div class="flex items-center gap-4 mb-8 bg-surface-container-low p-3 rounded-full border border-surface-variant">
+<button class="w-10 h-10 rounded-full bg-gradient-to-br from-primary to-primary-container text-on-primary-container flex items-center justify-center shadow-[0_0_20px_rgba(88,231,251,0.3)]">
+<span class="material-symbols-outlined" data-icon="play_arrow" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</button>
+<div class="flex-1 flex items-center gap-3">
+<span class="text-on-surface-variant text-xs font-medium font-body w-10 text-right">02:34</span>
+<!-- Progress Bar -->
+<div class="flex-1 h-2 bg-surface-variant rounded-full relative">
+<div class="absolute left-0 top-0 h-full bg-primary rounded-full w-[45%]"></div>
+<div class="absolute left-[45%] top-1/2 -translate-y-1/2 w-4 h-4 bg-primary rounded-full shadow-[0_0_10px_rgba(88,231,251,0.5)] border-2 border-surface"></div>
+</div>
+<span class="text-on-surface-variant text-xs font-medium font-body w-10">05:48</span>
+</div>
+</div>
+<!-- Key Takeaways -->
+<section class="bg-surface-container-low p-5 rounded-xl border border-surface-variant/50 relative overflow-hidden">
+<!-- Subtle glow effect -->
+<div class="absolute -top-10 -right-10 w-32 h-32 bg-primary/10 rounded-full blur-3xl pointer-events-none"></div>
+<h4 class="text-primary font-headline font-bold text-sm tracking-widest uppercase mb-4 opacity-80">Principais Aprendizados</h4>
+<ul class="space-y-4">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-xl mt-0.5 opacity-80" data-icon="check_circle">check_circle</span>
+<p class="text-on-surface font-body text-sm leading-relaxed">A riqueza não é o que você vê, mas o dinheiro não gasto que oferece opções e flexibilidade no futuro.</p>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-xl mt-0.5 opacity-80" data-icon="check_circle">check_circle</span>
+<p class="text-on-surface font-body text-sm leading-relaxed">Sobreviver no mercado importa mais do que obter os maiores retornos a curto prazo.</p>
+</li>
+</ul>
+</section>
+<!-- Right Side Bar (Interaction Icons) -->
+<div class="fixed right-4 bottom-28 flex flex-col items-center gap-6 z-20">
+<button class="flex flex-col items-center gap-1 group">
+<div class="w-12 h-12 rounded-full bg-surface-container-low/80 backdrop-blur-md flex items-center justify-center border border-surface-variant/50 shadow-lg group-hover:bg-surface-variant transition-colors">
+<span class="material-symbols-outlined text-on-surface group-hover:text-error transition-colors" data-icon="favorite" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</div>
+<span class="text-on-surface-variant text-[10px] font-medium drop-shadow-md">4.3k</span>
+</button>
+<button class="flex flex-col items-center gap-1 group">
+<div class="w-12 h-12 rounded-full bg-surface-container-low/80 backdrop-blur-md flex items-center justify-center border border-surface-variant/50 shadow-lg group-hover:bg-surface-variant transition-colors">
+<span class="material-symbols-outlined text-on-surface group-hover:text-primary transition-colors" data-icon="chat_bubble">chat_bubble</span>
+</div>
+<span class="text-on-surface-variant text-[10px] font-medium drop-shadow-md">261</span>
+</button>
+<button class="flex flex-col items-center gap-1 group">
+<div class="w-12 h-12 rounded-full bg-surface-container-low/80 backdrop-blur-md flex items-center justify-center border border-surface-variant/50 shadow-lg group-hover:bg-surface-variant transition-colors">
+<span class="material-symbols-outlined text-on-surface group-hover:text-tertiary transition-colors" data-icon="bookmark">bookmark</span>
+</div>
+<span class="text-on-surface-variant text-[10px] font-medium drop-shadow-md">1.1k</span>
+</button>
+<button class="flex flex-col items-center gap-1 group">
+<div class="w-12 h-12 rounded-full bg-surface-container-low/80 backdrop-blur-md flex items-center justify-center border border-surface-variant/50 shadow-lg group-hover:bg-surface-variant transition-colors">
+<span class="material-symbols-outlined text-on-surface group-hover:text-secondary transition-colors" data-icon="share">share</span>
+</div>
+</button>
+</div>
+</main>
+<!-- Bottom Navigation Bar (Shared Component) -->
+<nav class="fixed bottom-0 w-full z-50 rounded-t-[1.5rem] bg-[#0b0f0f]/80 backdrop-blur-2xl shadow-[0px_-4px_20px_rgba(0,0,0,0.5)] flex justify-around items-center px-2 py-3 pb-safe md:hidden">
+<button class="flex flex-col items-center justify-center bg-[#212727] text-[#58e7fb] rounded-2xl px-5 py-2 hover:text-[#58e7fb] transition-all active:scale-90 duration-300">
+<span class="material-symbols-outlined mb-1" data-icon="home" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-['Inter'] text-[10px] font-medium">Início</span>
+</button>
+<button class="flex flex-col items-center justify-center text-[#fafdfc]/60 px-5 py-2 hover:text-[#58e7fb] transition-all active:scale-90 duration-300">
+<span class="material-symbols-outlined mb-1" data-icon="search">search</span>
+<span class="font-['Inter'] text-[10px] font-medium">Explorar</span>
+</button>
+<button class="flex flex-col items-center justify-center text-[#fafdfc]/60 px-5 py-2 hover:text-[#58e7fb] transition-all active:scale-90 duration-300">
+<span class="material-symbols-outlined mb-1" data-icon="bookmark">bookmark</span>
+<span class="font-['Inter'] text-[10px] font-medium">Salvos</span>
+</button>
+<button class="flex flex-col items-center justify-center text-[#fafdfc]/60 px-5 py-2 hover:text-[#58e7fb] transition-all active:scale-90 duration-300">
+<span class="material-symbols-outlined mb-1" data-icon="person">person</span>
+<span class="font-['Inter'] text-[10px] font-medium">Perfil</span>
+</button>
+</nav>
+</body></html>

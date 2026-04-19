@@ -1,0 +1,21 @@
+{
+  "name": "feedbook",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Protótipo web/PWA de feed de livros com pipeline local de conteúdo.",
+  "scripts": {
+    "dev": "npm --workspace @feedbook/web run dev",
+    "build": "npm run build --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "pipeline": "npm run pipeline --workspace @feedbook/content-pipeline --",
+    "pipeline:server": "npm run server --workspace @feedbook/content-pipeline"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*",
+    "tools/*"
+  ],
+  "engines": {
+    "node": ">=20"
+  }
+}

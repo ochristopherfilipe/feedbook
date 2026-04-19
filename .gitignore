@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.DS_Store
+.env
+.env.*
+apps/web/public/content/feed.json
+apps/web/public/content/books/
+apps/web/public/content-dev/
+storage-local/books/
+storage-local/intake/
+*.log
